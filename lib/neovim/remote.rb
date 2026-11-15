@@ -36,7 +36,7 @@ module Neovim
 
       def initialize *args
         z = self.class::KEYS.zip args
-        @cont = z.inject Hash.new do |c,(h,k)| c[h] = k ; c end
+        @cont = z.to_h
       end
 
       def inspect
