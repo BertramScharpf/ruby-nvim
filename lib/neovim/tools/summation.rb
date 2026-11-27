@@ -2,7 +2,7 @@
 #  neovim/tools/summation.rb  --  Summation of numbers
 #
 
-require "supplement"
+require "neovim/foreign/supplement"
 require "bigdecimal"
 
 
